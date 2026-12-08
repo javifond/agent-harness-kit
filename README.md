@@ -22,15 +22,16 @@ A small, technology-agnostic set of practices and guardrails for building softwa
 ## How work flows
 
 ```mermaid
-flowchart LR
-    A([Intake]) --> B[Plan +<br/>invariant check]
-    B --> C[Build in slices]
-    C --> D[Verify]
-    D --> E{Council}
-    E --> F[Atomic commits]
-    F --> G[Draft PR]
-    G --> H[Triage feedback]
-    H --> I([Close])
+flowchart TB
+    subgraph make [Make it]
+        direction LR
+        A([Intake]) --> B[Plan +<br/>invariant check] --> C[Build in slices] --> D[Verify]
+    end
+    subgraph ship [Ship it]
+        direction LR
+        E{Council} --> F[Atomic commits] --> G[Draft PR] --> H[Triage feedback] --> I([Close])
+    end
+    make --> ship
 ```
 
 Small work skips phases; the scope table in the [deliver skill](core/skills/hk-deliver/SKILL.md) says which.

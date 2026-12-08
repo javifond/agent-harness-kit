@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "status": "active",
+  "must": "Replace this with one must or never statement about behaviour that would cause real harm if it broke.",
+  "why": "Replace this with the one-line reason.",
+  "applies": [
+    { "paths": ["src/example/**"] }
+  ]
+}

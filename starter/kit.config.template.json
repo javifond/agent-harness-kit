@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "base": ["origin/main", "main"],
+  "tests": ["tests/**", "**/*.test.*", "**/*_test.*"],
+  "generated": ["**/*.lock", "dist/**", "build/**"],
+  "docs": ["**/*.md", "docs/**"],
+  "surface": ["AGENTS.md", ".agents/**"],
+  "exempt": [],
+  "tiers": {
+    "skipMaxLines": 40,
+    "largeMinLines": 400,
+    "splitMinLines": 2000
+  },
+  "delta": {
+    "fullRunMinLines": 60
+  },
+  "council": {
+    "minorBudget": 5,
+    "specialistsMax": 2,
+    "tuneUpEvery": 20
+  }
+}
